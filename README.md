@@ -65,6 +65,7 @@ The database file (`.db` / `.sqlite`) contains real customer and ledger data, so
 
 - [x] Khata, century scoreboard, reports
 - [x] Flutter Android version
+- [ ] Ai Agents
 - [ ] Data backup / export
 - [ ] Printable receipts
 
